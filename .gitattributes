@@ -1,0 +1,11 @@
+# Force GitHub Linguist to detect these as JavaScript/CSS
+*.js linguist-language=JavaScript linguist-detectable=true
+*.jsx linguist-language=JavaScript linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+*.html linguist-language=HTML linguist-detectable=true
+
+# Exclude lock/config/data files from language stats
+bun.lock linguist-detectable=false
+package-lock.json linguist-detectable=false
+vite.config.js linguist-detectable=false
+*.json linguist-detectable=false

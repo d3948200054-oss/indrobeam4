@@ -1,0 +1,6 @@
+{
+  "name": "CatalogAPI — PostgreSQL REST CRUD Explorer",
+  "description": "Structured RESTful CRUD API connected to PostgreSQL with Zod validation, pagination, search filtering, relational categories, and interactive API documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
